@@ -1,3 +1,5 @@
+import { type Expense, calculateTotal } from "./models/Expense";
+
 class Project {
     public nome: string;
     private despesas: number;
@@ -26,22 +28,7 @@ class Project {
     }
 }
 
-class Employee {
-
-    private id: number
-    public nome: string;
-    protected salario: number;
-
-    constructor(id: number, nome: string, salario: number) {
-        this.id = id
-        this.nome = nome;
-        this.salario = salario;
-    }
-
-    calcularSalario(): number {
-        return this.salario * 12
-    }
-}
+import Employee from "./models/Employee";
 
 class Engenheiro extends Employee {
     crea: string;
