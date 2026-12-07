@@ -138,3 +138,26 @@ class Engineer extends Funcionario {
         return this.salary * 0.15
     }
 }
+interface Despesa {
+    id: number;
+    descricao: string;
+    valor: number;
+}
+//variavel ficticia dos dados
+const despesas: Despesa[] = []
+
+function calcularDesconto(valor: number, percentual: number) {
+    return valor - (valor * percentual / 100);
+}
+
+function buscarDespesa(id: number): Despesa | undefined {
+    const result = despesas.find(despesa => despesa.id === id)
+    return result;
+}
+
+function exibirDespesa(id: number): void {
+    const despesa = buscarDespesa(id);
+    if (despesa) {
+        console.log(despesa.descricao);
+    }
+}
