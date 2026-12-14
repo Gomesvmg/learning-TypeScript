@@ -77,7 +77,7 @@ export function validarRegistrarGasto(
     if (descricao === "") {
         erros.push({
             campo: 'descricao',
-            mensagem: 'descricao deve ser um texto não vazio"
+            mensagem: 'descricao deve ser um texto não vazio'
         })
     }
 
